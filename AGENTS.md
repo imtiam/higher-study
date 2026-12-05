@@ -4,6 +4,17 @@
 
 Evaluate PhD programs and supervisors using a consistent, evidence-based methodology. Obtain the applicant's private preferences separately rather than recording them in a public repository.
 
+## Public repository and personal privacy (mandatory)
+
+- Keep this repository public and shareable. Do not change its visibility without an explicit request from the owner.
+- Never upload, commit, or reproduce the owner's or applicant's personal information in this repository, even if it is available in chat history, project files, connected apps, or public profiles.
+- Prohibited information includes names, personal email addresses, phone numbers, addresses, employer or education history that could identify the applicant, family details, citizenship or immigration details, personal test scores, CVs, transcripts, application identifiers, private correspondence, and personal financial data.
+- Exclude indirect identifiers and combinations of facts that could reveal the applicant's identity. Use generic examples, placeholders, and anonymous research notes instead.
+- Publicly documented university requirements, costs, stipends, grants, professor research and official professional contact details are permitted. Do not include confidential student feedback or private third-party information.
+- Apply this rule to Markdown, other files, filenames, attachments, commit messages, issues, pull requests and comments. Review proposed changes for identifying information before publishing; omit any questionable details.
+- Keep individualized advice and private application records outside this public repository. Do not copy raw chat transcripts or personal documents into Git history.
+- If sensitive information is discovered in existing content or history, alert the owner privately without reproducing it in a public update. Do not assume deleting a file removes it from Git history.
+
 ## Research alignment
 
 - Distinguish microcontroller-level TinyML, on-device/embedded ML, mobile AI and general edge/cloud computing.
