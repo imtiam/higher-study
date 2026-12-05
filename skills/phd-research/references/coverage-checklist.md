@@ -10,7 +10,13 @@ Use these prompts to review a completed report. Mark Complete / Partial / Not ch
 | Research fit supported by papers/projects | | |
 | Recruitment distinguished from funding | | |
 | Mentoring, workload and flexibility evidence assessed | | |
-| Cost, tax and family resources checked when relevant | | |
+| Requested department and topic-specific reputation, ranking scope and evidence checked (university hunt) | | |
+| Average/typical stipend, pay months, tuition/fees and insurance checked (university hunt) | | |
+| Federal, state and local income tax and payroll assumptions checked (university hunt) | | |
+| Near-campus individual and family itemized budgets, rent, food, transport, utilities and healthcare checked (university hunt) | | |
+| After-tax affordability, funding gap and summer scenario assessed (university hunt) | | |
+| Schooling, childcare and family resources checked when relevant | | |
+| Nearest 3–4 verified mosques, addresses and distance method checked (university hunt) | | |
 | Alternatives and unmet preferences disclosed | | |
 | Public opinions distinguished from verified facts | | |
 | Sources, dates, assumptions and unknowns included | | |

@@ -64,7 +64,7 @@ For other agents that support the open standard, import the complete folder usin
 Claude Code example:
 
 ```text
-/phd-research university hunt: University of Texas at Dallas
+/phd-research university hunt: University of Texas at Dallas; Department: Computer Science
 ```
 
 Natural-language examples for skills-enabled agents:
@@ -72,7 +72,7 @@ Natural-language examples for skills-enabled agents:
 ```text
 Use phd-research to shortlist TinyML professors at Texas A&M University.
 Use phd-research to investigate Jiayi Meng at UTA.
-Use phd-research to evaluate a university for Fall 2028.
+Use phd-research to evaluate UT Dallas; Department: Computer Science; Intake: Fall 2028.
 ```
 
 Default intake and technical focus are configurable. Current source verification needs web access. Reports stay local or in chat unless the user explicitly authorizes repository publishing; never publish applicant personal details. The skill does not provide access to any external tools by itself.
@@ -85,13 +85,14 @@ No need to copy the full instructions, provide a personal profile, or rely on pr
 
 ### 1. University hunt
 
-Use for university-level research: admissions, DET/GRE, funding, research areas, living costs, tax, family resources and deadlines.
+Use for university-level research: admissions, DET/GRE, department-specific research reputation, average/typical stipend, federal/state/local income tax, after-tax funding, near-campus individual and family itemized living costs (rent, food, transport, utilities, healthcare and more), nearby mosques, family resources and deadlines. Provide the university and department; the research topic defaults to TinyML/Edge AI unless overridden.
 
 ```text
 Use the complete research instructions from:
 https://github.com/imtiam/higher-study/tree/main/instruction/university_hunt
 
 University: University of Texas at Dallas
+Department: Computer Science
 ```
 
 [Read instructions](instruction/university_hunt/README.md) | [Raw Markdown](https://raw.githubusercontent.com/imtiam/higher-study/main/instruction/university_hunt/README.md)

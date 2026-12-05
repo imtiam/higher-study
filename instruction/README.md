@@ -4,7 +4,7 @@ Each directory contains a standalone README.md that can be read by any web-enabl
 
 | Workflow | Input | Link |
 | --- | --- | --- |
-| University hunt | University name | [Instructions](university_hunt/) |
+| University hunt | University name + department (recommended); optional research topic | [Instructions](university_hunt/) |
 | University professor hunt | University name | [Instructions](university_professor_hunt/) |
 | Professor hunt | Professor name (university optional) | [Instructions](professor_hunt/) |
 
