@@ -40,6 +40,45 @@ This repository may be publicly visible. Do not commit personal records, private
 
 Give any web-enabled AI the workflow link and subject name. Each workflow is self-contained; see [instruction index](instruction/).
 
+## Reusable Agent Skill
+
+[**phd-research**](skills/phd-research/) is a portable, instruction-only skill following the [Agent Skills specification](https://agentskills.io/specification). It bundles all three research workflows, so users can install once and invoke whichever workflow they need. The original link-based instructions remain available.
+
+### Install in a skills-compatible agent
+
+Clone the repository and copy the entire `skills/phd-research/` folder (including `references/`) into your agent's skill directory. For example, in a Unix-like shell:
+
+```bash
+git clone https://github.com/imtiam/higher-study.git
+# Claude Code: personal skill
+mkdir -p ~/.claude/skills
+cp -R higher-study/skills/phd-research ~/.claude/skills/
+```
+
+In a Codex project that supports project skills, copy the same folder into `.agents/skills/` at that project's root. Check the current product documentation before installing: [Claude Code skills](https://code.claude.com/docs/en/skills), [OpenAI skills](https://developers.openai.com/plugins/concepts/skills).
+
+For other agents that support the open standard, import the complete folder using their documented skill installation method. For chat-only agents, use the direct [SKILL.md](skills/phd-research/SKILL.md) link and ask them to read the relevant bundled reference, or use the standalone prompts below. The public repository does not require GitHub write access to read.
+
+### Invoke
+
+Claude Code example:
+
+```text
+/phd-research university hunt: University of Texas at Dallas
+```
+
+Natural-language examples for skills-enabled agents:
+
+```text
+Use phd-research to shortlist TinyML professors at Texas A&M University.
+Use phd-research to investigate Jiayi Meng at UTA.
+Use phd-research to evaluate a university for Fall 2028.
+```
+
+Default intake and technical focus are configurable. Current source verification needs web access. Reports stay local or in chat unless the user explicitly authorizes repository publishing; never publish applicant personal details. The skill does not provide access to any external tools by itself.
+
+**Maintenance:** The skill references are snapshots of the standalone instruction files. When editing a workflow, update its matching bundled reference in the same commit. Skill packaging does not establish an open-source license; review reuse terms before redistributing modified copies.
+
 ## How to use with ChatGPT or other AI agents
 
 No need to copy the full instructions, provide a personal profile, or rely on previous chats. Start a new conversation in a web-enabled AI (ChatGPT, Claude, Gemini, or another agent) and copy one of the prompts below. Replace the example subject with the university or professor you want to investigate.
