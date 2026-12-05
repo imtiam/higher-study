@@ -11,7 +11,7 @@
 | A2 | Muhammad Rashed (CSE) | AI accelerators, hardware–software co-design, computer architecture | Positive classroom feedback; previously reported 5/5 (2 reviews) | [Website](https://mrhrashed.github.io/) · [Lab](https://nextgen-compute.github.io/) · [Reviews](https://www.ratemyprofessors.com/professor/3070830) · muhammad.rashed@uta.edu |
 | A3 | Miao Yin (CSE) | Efficient AI, compression, edge computing; strong efficient-inference fit | Limited independent feedback; encouraging self-reported mentoring activity | [Lab](https://noodle-lab.github.io/) · miao.yin@uta.edu |
 | A4 | Yoon Chae (CSE) | IoT, wearable sensing, low-power systems, ML | Limited/mixed classroom feedback; previously reported invitation for prospective PhD students | [Website](https://www.yoonchae.net/) · [Reviews](https://www.coursicle.com/uta/professors/Yoon%2BChae/) · yoon.chae@uta.edu |
-| A5 | Habeeb Olufowobi (CSE) | Embedded and real-time systems, CPS security, ML; strongest RTOS fit | Some classroom workload complaints; lab culture needs investigation | [Website](https://dipupo.github.io/) · [Lab](https://csslab.uta.edu/) · [Reviews](https://www.ratemyprofessors.com/professor/2626561) · habeeb.olufowobi@uta.edu |
+| A5 | Habeeb Olufowobi (CSE) | Embedded and real-time systems, CPS security, ML; strongest RTOS fit | Some     classroom workload complaints; lab culture needs investigation | [Website](https://dipupo.github.io/) · [Lab](https://csslab.uta.edu/) · [Reviews](https://www.ratemyprofessors.com/professor/2626561) · habeeb.olufowobi@uta.edu |
 
 ## Secondary candidates
 
@@ -26,9 +26,33 @@
 
 **Unknown for all nine professors:** actual PhD working hours, weekend expectations, remote-work flexibility, family accommodations and Fall 2027 funded openings. Independent lab-culture feedback was not established for the secondary candidates either. Classroom reviews are not evidence of PhD supervision quality; no professor should be labeled a workaholic or family-friendly on this basis.
 
+## UTA — Fall 2027 PhD recruitment status
+
+**Assessment date:** December 5, 2026 (carried over from the preceding recruitment discussion).
+
+| Professor | Recruitment status | Available evidence |
+|---|---|---|
+| Yoon Chae | General recruitment invitation | [Website](https://www.yoonchae.net/) invites prospective PhD applicants; intake unspecified. |
+| Habeeb Olufowobi | Promising funding signal | Reported $750,000 DOE research award in July 2026; no confirmed opening. |
+| Miao Yin | Promising funding signal | Reported NSF CAREER award in May 2026 and Amazon Research Award in November 2026; no confirmed opening. |
+| Chenyun Pan | General recruitment invitation | Faculty website encourages prospective students to contact him; intake unspecified. |
+| Muhammad Rashed | Unconfirmed | Previous PhD recruitment announcement from 2024; no Fall 2027 confirmation. |
+| Jiayi Meng | Unconfirmed | Active research; no specific Fall 2027 announcement identified. |
+| Young-Tae Kim | Unconfirmed | No current recruitment announcement identified. |
+| Hong Jiang | Unconfirmed | No current recruitment announcement identified. |
+| Hao Che | Unconfirmed | No current recruitment announcement identified. |
+
+**Summary:** 0/9 confirmed Fall 2027 openings; 2/9 general recruitment invitations; 2/9 promising funding signals; 5/9 other unconfirmed candidates.
+
+**Recruitment-focused outreach order:** Yoon Chae → Miao Yin → Habeeb Olufowobi → Muhammad Rashed → Jiayi Meng → Chenyun Pan. This differs from the provisional research/social-feedback priority above.
+
+**Action:** Email professors in December 2026 and follow up in January 2027. Ask explicitly about Fall 2027 recruitment, funded RA positions and funding duration. General invitations and research grants do not guarantee available funded positions. No announcement found does not mean a professor is not recruiting.
+
+*Recruitment evidence is carried over from the previous discussion and has not been independently reverified in this file update.*
+
 ## Decision and next steps
 
-- Contact Meng and Rashed first for encouraging classroom feedback; retain Olufowobi and Yin for strong technical alignment and Chae for low-power IoT.
+- Use the recruitment-focused outreach order above for initial emails; prioritize investigating Meng and Rashed for encouraging classroom feedback, and retain Olufowobi and Yin for strong technical alignment and Chae for low-power IoT.
 - Verify recent MCU-level TinyML publications: a dedicated TinyML lab has not been established by this review.
 - Speak privately with two current PhD students and one alumnus per shortlisted lab. Ask about weekly hours, mandatory attendance, weekends, childcare flexibility, vacation, publication targets, graduation timelines and funding stability.
 - Suggested research direction: **Resource-Aware and Real-Time Machine Learning Inference for Resource-Constrained Edge Devices.**
