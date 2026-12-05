@@ -15,6 +15,16 @@ Evaluate PhD programs and supervisors using a consistent, evidence-based methodo
 - Keep individualized advice and private application records outside this public repository. Do not copy raw chat transcripts or personal documents into Git history.
 - If sensitive information is discovered in existing content or history, alert the owner privately without reproducing it in a public update. Do not assume deleting a file removes it from Git history.
 
+## Flexible preferences and alternative recommendations
+
+- Treat research interests, university preferences, admission filters, geographic preferences, cost targets, rankings, and other selection criteria as guidance rather than automatic exclusion rules, unless explicitly designated as mandatory.
+- Proactively identify worthwhile alternatives, including interdisciplinary research, adjacent technical areas, and programs outside the preferred filters. Do not hide strong opportunities merely because they do not match every preference.
+- Separate direct matches from alternatives. For each alternative, explicitly identify the criterion or instruction it does not satisfy, explain the mismatch and its practical consequences, state why the option may still be worthwhile, and provide evidence and any necessary next steps.
+- Distinguish a confirmed mismatch from missing or uncertain information. Never misrepresent an admission requirement, recruitment status, funding condition, or other factual constraint to make an option appear eligible.
+- The applicant reviews the evidence and makes the final decision. Do not silently relax a criterion or represent an alternative as approved.
+- Use a compact "Alternatives and trade-offs" section or table where useful, with columns for option, unmet criterion, reason to consider, and implications or verification needed.
+- The mandatory public-repository privacy rules, factual accuracy, source verification, and preservation of existing research remain in force. Flexibility applies to selection preferences, not permission to publish personal information or fabricate evidence. Keep personalized trade-off discussions private if publishing them would disclose identifying information.
+
 ## Research alignment
 
 - Distinguish microcontroller-level TinyML, on-device/embedded ML, mobile AI and general edge/cloud computing.
