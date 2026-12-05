@@ -31,3 +31,11 @@ PhD research and application planning workspace.
 ## Privacy
 
 This repository may be publicly visible. Do not commit personal records, private correspondence, identifying application details, confidential student feedback, or sensitive financial information. Keep those in private storage. Verify visibility before adding sensitive information.
+
+## Standalone AI research instructions
+
+- [University hunt](instruction/university_hunt/)
+- [University professor hunt](instruction/university_professor_hunt/)
+- [Individual professor hunt](instruction/professor_hunt/)
+
+Give any web-enabled AI the workflow link and subject name. Each workflow is self-contained; see [instruction index](instruction/).
