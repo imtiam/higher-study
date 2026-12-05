@@ -1,0 +1,36 @@
+# PhD University Shortlist — Fall 2027
+
+**Current DET score:** 115  
+**Target DET score:** 130–135  
+**GRE preference:** Not required or optional  
+**Research interests:** RTOS, embedded systems, C++, Edge AI, TinyML, mobile computing.  
+**Selection criteria:** Fully funded PhD, affordable family living costs, low or zero state income tax, and research alignment.
+
+| # | University | State | Minimum DET score | GRE requirement | Application priority |
+|---:|---|---|---|---|---|
+| 1 | University of Louisiana at Lafayette (ULL) | Louisiana (LA) | 110 | Optional | Very high |
+| 2 | Texas Tech University | Texas (TX) | 100 | Waived (CS); optional/recommended (EE) | Very high |
+| 3 | University of Texas at San Antonio (UTSA) | Texas (TX) | 100 | Not listed as required (CS) | Very high |
+| 4 | University of Texas at Dallas (UT Dallas) | Texas (TX) | 105 | Not required (ECE) | High |
+| 5 | Washington State University | Washington (WA) | 105 | Optional | High |
+| 6 | University of Texas at Arlington (UTA) | Texas (TX) | 100* | Not required (CS/CE) | High |
+| 7 | University of North Texas (UNT) | Texas (TX) | 100* | Optional | High |
+| 8 | Mississippi State University | Mississippi (MS) | 105 | Optional; may help for assistantships | High |
+| 9 | South Dakota Mines | South Dakota (SD) | 105 | Not required (EE) | High |
+| 10 | Texas State University | Texas (TX) | 115 | Not required (CS) | High |
+| 11 | University of Wyoming | Wyoming (WY) | 110 | Optional | Medium |
+| 12 | Iowa State University | Iowa (IA) | 115 | Optional (CS) | Competitive |
+| 13 | Tennessee Technological University | Tennessee (TN) | 100 | Conflicting policies; confirm for international applicants | Conditional |
+| 14 | University of Tennessee, Knoxville | Tennessee (TN) | 120 | Optional (EECS) | After DET retake |
+| 15 | Indiana University Bloomington | Indiana (IN) | 130 (recommended) | Optional (Intelligent Systems Engineering) | After DET retake |
+| 16 | Purdue University | Indiana (IN) | 115 + required subscores | Not required (CS) | Ambitious |
+| 17 | Texas A&M University, College Station | Texas (TX) | DET not listed as accepted; alternative English proof needed | Department-specific; verify | Ambitious |
+
+## Notes
+
+- * University-level DET threshold; confirm the specific department's requirements.
+- CS = Computer Science; CE = Computer Engineering; EE = Electrical Engineering; ECE = Electrical and Computer Engineering; EECS = Electrical Engineering and Computer Science.
+- The table preserves the previously discussed shortlist and priorities. Requirements have not been independently reverified during file creation and may change for Fall 2027.
+- GRE and English requirements vary by department. Admission eligibility does not guarantee assistantship eligibility or funding; teaching assistantships may require additional English proficiency assessments.
+- Texas A&M is intentionally retained as an exception to the DET-only preference.
+- Priority reflects research fit and family affordability, not a verified probability of admission or funding.
