@@ -25,6 +25,7 @@
 | 15 | Indiana University Bloomington | Indiana (IN) | 130 (recommended) | Optional (Intelligent Systems Engineering) | After DET retake |
 | 16 | Purdue University | Indiana (IN) | 115 + required subscores | Not required (CS) | Ambitious |
 | 17 | Texas A&M University, College Station | Texas (TX) | DET not listed as accepted; alternative English proof needed | Department-specific; verify | Ambitious |
+| 18 | Tulane University | Louisiana (LA) | Not accepted for PhD; alternative English proof needed | Not required (CS) | Conditional – English test |
 
 ## Notes
 
