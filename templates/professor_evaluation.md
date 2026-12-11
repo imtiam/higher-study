@@ -13,7 +13,11 @@
 - Name / department / public professional contact:
 - Lab and faculty website:
 - Recent relevant papers and projects (date + source):
-- Research fit and suggested topic:
+- Matching research area and fit:
+- Deployment platform and reported measurements:
+- Transferable technical skills and gaps (generic in public reports):
+- Interaction task and human evaluation (when applicable):
+- Suggested thesis topic:
 - Recruitment evidence (intake, source, date):
 - Funding evidence (not a guarantee):
 - Mentoring and work-life balance evidence:

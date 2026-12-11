@@ -1,6 +1,6 @@
 ---
 name: phd-research
-description: Research and compare PhD universities, identify potential supervisors, or investigate individual professors with evidence-based checks on admissions, funding, departmental reputation, stipends, taxes, individual and family living costs, nearby community amenities, TinyML and Edge AI research, recruitment, mentoring, workload and family-compatible lab culture. Use for university hunts, professor shortlists and supervisor due diligence.
+description: Research and compare PhD universities, identify potential supervisors, or investigate individual professors with evidence-based checks on admissions, funding, departmental reputation, stipends, taxes, individual and family living costs, nearby community amenities, TinyML, Edge AI, robotics, and human-computer interaction research, recruitment, mentoring, workload and family-compatible lab culture. Use for university hunts, professor shortlists and supervisor due diligence.
 compatibility: Requires current web research for verified findings. Repository write access is optional and only needed for authorized publishing.
 metadata:
   version: "1.1.0"
@@ -22,7 +22,7 @@ Read the selected reference before researching. For a combined request, read all
 
 ## Execute
 
-1. Identify the subject, target intake and, for university hunts, the requested department/program and research topic. If no department is given, identify relevant departments and disclose the assumption. Defaults in the references are US PhD, Fall 2027, TinyML/Edge AI and embedded systems. These are configurable research filters, not personal facts. Users can specify another intake, country, discipline or priorities; adapt technical and admissions checks accordingly.
+1. Identify the subject, target intake and, for university hunts, the requested department/program and research topic. If no department is given, identify relevant departments and disclose the assumption. The default is a US PhD for Fall 2027. The university hunt defaults to TinyML/Edge AI. Both professor hunts prioritize TinyML/Edge AI, robotics, and human-computer interaction, with particular attention to embedded platforms, wearables, real-time systems and sensor-based work. These are configurable research filters, not personal facts. Users can specify another intake, country, discipline or priorities; adapt technical and admissions checks accordingly.
 2. Verify identity, campus, department and relevant official sources. Use current web research, dated primary evidence and cross-checks. If current web access is unavailable, provide only clearly labeled preliminary information and a verification plan.
 3. Follow every applicable research check and output section in the chosen reference. Preserve the distinction between research fit, eligibility, recruiting, funding and supervision evidence. For university hunts, include topic-specific department reputation, average/typical stipend, federal/state/local income tax, itemized near-campus individual and family budgets, after-tax affordability and 3–4 verified nearby mosques as optional community amenities.
 4. Consider worthwhile alternatives outside preferences. Explicitly state which preference is unmet, consequences, evidence, reasons to consider and next actions. Missing evidence is not a mismatch. The user makes the final decision.

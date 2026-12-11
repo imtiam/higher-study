@@ -70,7 +70,7 @@ Claude Code example:
 Natural-language examples for skills-enabled agents:
 
 ```text
-Use phd-research to shortlist TinyML professors at Texas A&M University.
+Use phd-research to shortlist TinyML, Edge AI, embedded robotics, and HCI professors at Texas A&M University.
 Use phd-research to investigate Jiayi Meng at UTA.
 Use phd-research to evaluate UT Dallas; Department: Computer Science; Intake: Fall 2028.
 ```
@@ -99,7 +99,7 @@ Department: Computer Science
 
 ### 2. University professor hunt
 
-Use to discover and shortlist professors by TinyML/Edge AI research fit, recruitment, funding, mentoring and work-life balance.
+Use to discover and shortlist professors in TinyML, Edge AI, robotics, and human-computer interaction. The workflow checks for evidence of wearable and embedded deployment, real-time systems, sensor-based work, and evaluation of interactive systems alongside recruitment, funding, mentoring, and work-life balance.
 
 ```text
 Use the complete research instructions from:

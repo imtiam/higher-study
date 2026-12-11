@@ -8,6 +8,8 @@ Use these prompts to review a completed report. Mark Complete / Partial / Not ch
 | Subject, affiliation, campus and intake verified | | |
 | Current official requirements and deadlines checked | | |
 | Research fit supported by papers/projects | | |
+| Matching research area, deployment platform, transferable skills and skills gaps documented (professor hunts) | | |
+| Interaction task, prototype, and human evaluation assessed when relevant (professor hunts) | | |
 | Recruitment distinguished from funding | | |
 | Mentoring, workload and flexibility evidence assessed | | |
 | Requested department and topic-specific reputation, ranking scope and evidence checked (university hunt) | | |
