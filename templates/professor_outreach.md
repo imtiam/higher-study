@@ -1,6 +1,6 @@
 # Professor outreach template
 
-**Subject:** Prospective PhD student – [Intake] – [Research area]
+**Subject:** Prospective PhD Student ([Intake]) - [Research Area]
 
 Dear Professor [Last Name],
 

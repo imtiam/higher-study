@@ -149,7 +149,7 @@ Skills to develop: RF fundamentals, SDR and IQ data, signal processing, OFDM/5G/
 
 Generic draft (not sent):
 
-> Subject: Prospective Fall 2027 PhD applicant — resource-constrained edge AI and IoT
+> Subject: Prospective PhD Student (Fall 2027) - Resource-Constrained Edge AI and IoT
 >
 > Dear Dr. Chae,
 >

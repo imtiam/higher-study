@@ -84,7 +84,7 @@ Ask willing current/former students via public academic profiles: realistic hour
 
 Suggested first email (generic placeholders):
 
-Subject: Fall 2027 PhD inquiry — real-time mobile and edge AI systems
+Subject: Prospective PhD Student (Fall 2027) - Real-Time Mobile and Edge AI Systems
 
 Dear Dr. Meng,
 

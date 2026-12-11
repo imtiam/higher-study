@@ -134,7 +134,7 @@ Ask willing students privately and without collecting identifying details for pu
 
 Suggested email (not sent):
 
-**Subject:** Fall 2027 PhD inquiry — efficient on-device AI systems
+**Subject:** Prospective PhD Student (Fall 2027) - Efficient On-Device AI Systems
 
 Dear Dr. Yin,
 
