@@ -7,6 +7,17 @@ Use these prompts to review a completed report. Mark Complete / Partial / Not ch
 | Correct workflow and full reference read | | |
 | Subject, affiliation, campus and intake verified | | |
 | Current official requirements and deadlines checked | | |
+| All 18 university-hunt sections and required fields included in chat and Markdown | | |
+| Application fees (international/domestic), waiver eligibility and separate charges checked | | |
+| Application documents, recommendation count, prerequisites, direct entry, advisor rules checked | | |
+| DET overall/subscores, other tests, validity, TA English and program-specific GRE checked | | |
+| Opening, funding priority, international and final deadlines separately dated and verified | | |
+| Student/spouse/child insurance premiums, contribution, summer coverage checked | | |
+| Named near-campus housing, campus/family housing rates and commute checked | | |
+| Current papers, labs, faculty professional profiles and contact priority checked | | |
+| Career/industry, internship, international support and actionable application plan included | | |
+| Budget totals, tax calculations, pay-month basis and annual funding gaps recomputed | | |
+| Missing high-impact evidence rechecked; remaining gaps explicitly identified | | |
 | Research fit supported by papers/projects | | |
 | Recruitment distinguished from funding | | |
 | Mentoring, workload and flexibility evidence assessed | | |

@@ -85,14 +85,18 @@ No need to copy the full instructions, provide a personal profile, or rely on pr
 
 ### 1. University hunt
 
-Use for university-level research: admissions, DET/GRE, department-specific research reputation, average/typical stipend, federal/state/local income tax, after-tax funding, near-campus individual and family itemized living costs (rent, food, transport, utilities, healthcare and more), nearby mosques, family resources and deadlines. Provide the university and department; the research topic defaults to TinyML/Edge AI unless overridden.
+Use for a full, mandatory 18-section university report in chat and portable Markdown: application fees/waivers, required documents, English/GRE and program-specific deadlines, degree requirements, research reputation, labs and faculty, recent papers, stipend, taxes, housing, dependent insurance, itemized individual/family budgets and funding gaps, schools/childcare, transit, mosques and halal amenities, career opportunities, alternatives and an actionable application checklist. The instructions require current evidence, explicit unknowns and a field-level completeness audit. Provide the university and optionally the department; the research topic defaults to TinyML/Edge AI unless overridden. Use the raw Markdown link if a directory page is inaccessible.
 
 ```text
 Use the complete research instructions from:
 https://github.com/imtiam/higher-study/tree/main/instruction/university_hunt
 
 University: University of Texas at Dallas
-Department: Computer Science
+Department: Computer Science (optional)
+Research topic: TinyML and Edge AI
+Intake: Fall 2027
+
+Follow all 18 mandatory output sections. Show the full report in chat, include source links and a coverage audit, and do not omit unknown fields.
 ```
 
 [Read instructions](instruction/university_hunt/README.md) | [Raw Markdown](https://raw.githubusercontent.com/imtiam/higher-study/main/instruction/university_hunt/README.md)
