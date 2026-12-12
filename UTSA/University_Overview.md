@@ -1,5 +1,7 @@
 # UT San Antonio — University Overview
-Research date: 2026-12-06 | Intake: Fall 2027 | Topic: TinyML and Edge AI
+Original review: December 6, 2026 | Refresh: December 12, 2026 | Intake: Fall 2027 | Topic: TinyML, Edge AI and robotics
+
+This refresh follows the [university hunt](../instruction/university_hunt/README.md). Official admissions, assistantship, rental and living-wage pages returned proxy denials, so the earlier institutional figures below were carried forward. New housing evidence and faculty artifact checks are identified separately.
 
 ## Executive summary
 High priority, conditional on funding. R1 research university in San Antonio, Texas. Direct embedded TinyML research, zero state individual income tax, DET-compatible admissions and documented doctoral funding. Individual affordability is favorable; family affordability is challenging. This is a public, generic research report, not a personal application profile.
@@ -32,6 +34,8 @@ Sources: [CS](https://future.utsa.edu/programs/doctoral/computer-science/), [EE]
 | Dhireesha Kudithipudi | CE | Neuromorphic computing, low-power AI architectures | B | Unconfirmed / unknown |
 
 [RISE Lab](https://sites.google.com/view/iot-laboratory/home) (chen.pan@utsa.edu); [Mimi Xie](https://www.cs.utsa.edu/~mxie/) (mimi.xie@utsa.edu); [CS research](https://caicc.utsa.edu/computer-science/research/); [MATRIX AI](https://ai.utsa.edu/).
+[Updated professor shortlist](UTSA_Professor_Shortlist.md) adds Turgay Korkmaz for physical robot systems and Yongcan Cao for robot control and learning-based methods. Fall 2027 funding remains unverified for both.
+
 Technical fit is not evidence of supervisor flexibility, mentoring quality or funded recruitment. Contact Chen Pan and Mimi Xie first. MCU-level research is distinct from edge-server or cloud inference.
 
 ## Research reputation
@@ -47,7 +51,7 @@ R1; historical university-reported CS indicators: THE 2019 60th in US/top 250 gl
 Sources: [dissertations](https://caicc.utsa.edu/computer-science/research/dissertations.html), [DBLP](https://dblp.dagstuhl.de/pid/24/4105-60.html), [Xie research](https://www.cs.utsa.edu/~mxie/), [CE program](https://future.utsa.edu/programs/doctoral/computer-engineering/). Paper venues and exact grant terms require further verification.
 
 ## Funding
-2026–27 published standard rates, not measured average or guaranteed Fall 2027 offer.
+Published 2026–27 rates transcribed in the earlier review. The refresh could not re-open the official table. A measured average and guaranteed Fall 2027 amounts remain unverified.
 
 | Appointment | Annual | Monthly |
 |---|---:|---:|
@@ -76,7 +80,15 @@ Illustrative resident single student with standard deduction and student FICA ex
 Main Campus neighborhoods: UTSA Boulevard/Chase Hill for shared accommodation; Babcock/Hausman for family apartments (parts of Babcock estimated 5–10 minute drive); La Cantera/The Rim approximately 2–3 miles, generally pricier. Rent planning ranges: shared $500/650/850, private studio/1BR $850/1100/1400, 2BR $1250/1450/1950 (low/typical/high). Prior report noted Vista Ridge 2BR advertised $1295–1638; listing details and sample size not retained. These are estimates, not measured market averages.
 [Housing handbook](https://global.utsa.edu/students/handbook/), [off-campus marketplace](https://offcampushousing.utsa.edu/listing), [Bexar County benchmark](https://livingwage.mit.edu/counties/48029).
 
-Monthly USD, generic scenarios:
+### FY2027 metro rent versus Texas counties
+
+The accessible HUD/Census compilation gives **San Antonio–New Braunfels metro gross rent of $1,099 for a studio, $1,196 for one bedroom, $1,441 for two bedrooms and $1,864 for three bedrooms**. The 2020–24 ACS median gross rent for Bexar County in the same compilation was $1,354 (margin of error $12). I calculated a **$1,184 mean and $1,105 median** of the FY2027 two-bedroom gross-rent benchmarks across all 254 Texas counties, using one row per county with equal weight. The San Antonio two-bedroom benchmark is about $257 or 22% above that mean. The county comparison is a housing benchmark. A population-weighted Texas rent average and statewide all-expense household average were not verified. HUD gross rent includes most tenant-paid utilities, so do not add those again when using this benchmark. Current quotes near UTSA Boulevard, Babcock/Hausman, and La Cantera were blocked. [RentLimit compilation of HUD and U.S. Census Bureau data](https://github.com/rentlimit/us-fair-market-rents/blob/f0ac72c1e6866106a5298c2c1b53be73327b1bfc/us-fair-market-rents-fy2027-by-county.csv)
+
+Two adults aged 20–50 and a child aged 4–5 have national USDA food-at-home benchmarks of about **$799/month thrifty or $1,004/month moderate** in September 2026, including the three-person adjustment. At the $1,441 metro rent benchmark, that gives a housing-and-grocery subtotal of **$2,240–$2,445/month** before transport, phone, insurance, school or care. A 2018 DOL county data mirror records a Bexar County median preschool center price of $144.20/week, equivalent to about $625/month at 52 weeks. That is historical context, and a current quote is necessary. [USDA thrifty report](https://github.com/wmar-dev/usda-food-plan/blob/36fd340f534d60ed09af296031dc99a2acf77a0b/data/sources/2026-09/CostofFoodSep2026Thrifty.pdf) · [USDA moderate report](https://github.com/wmar-dev/usda-food-plan/blob/36fd340f534d60ed09af296031dc99a2acf77a0b/data/sources/2026-09/CostofFoodSep2026LowModLib.pdf) · [DOL data mirror](https://github.com/ceradrake/Capstone-Project/blob/e50be625698f613454030523c6c971a186aad82c/nationaldatabaseofchildcareprices.csv)
+
+### Earlier itemized planning scenarios
+
+Monthly USD. These earlier scenarios model base rent and utilities separately. Their allowances are estimates with no current provider quotes:
 | Expense | Individual low/typical/high | Family low/typical/high |
 |---|---|---|
 | Rent | 500 / 650 / 1400 | 1250 / 1450 / 1950 |
@@ -103,7 +115,7 @@ Family scenario: two adults and one child, no second income assumed. Dependent i
 | Typical family | -2019 | -24224 |
 | Typical family with childcare | -2819 | -33824 |
 
-Annual balances use unrounded annual net. If summer funding is absent, budget separately for unpaid months. Seek enhanced funding of at least $34–38k for frugal family scenario; higher for car/childcare.
+Annual balances use unrounded annual net. At the earlier $26,400 GRA II rate under the same tax scenario, typical family shortfalls would be about **$1,843/month ($22,112/year)** without paid care and **$2,643/month ($31,712/year)** with care. As a sensitivity test, using the USDA moderate grocery benchmark in place of the $650 family food allowance alone adds $354/month. An unpaid three-month summer would require covering about $11,400 at the typical no-care budget or $13,800 with care from other available funds. Confirm actual pay months and use written fees, premiums and lease figures before deciding.
 
 ## Schooling and relocation
 Northside ISD: kindergarten age 5 by September 1; eligible ages 3–4 pre-K, free subject to eligibility and seats. Fall 2027 enrollment not confirmed. Dedicated campus family housing not established. International support and student food pantry available.
@@ -118,7 +130,7 @@ Campus meditation/prayer room: H-E-B Student Union HSU 2.211A, prayer rugs and a
 ## Strategy and alternatives
 High priority conditional on funding. CS has clearer funding documentation; EE has direct embedded fit; CE has hardware fit but master's requirement needs confirmation. December 2026: contact Chen Pan and Mimi Xie about funded openings. January 2027: prepare SOP, CV, credential evaluation, recommendations. February 1: submit. March–April: evaluate offers; before acceptance confirm renewal, summer, fees, dependent insurance, school eligibility and supervision expectations.
 Compare UTA (embedded systems), UTD (hardware/software co-design), Texas A&M (engineering breadth), Texas State (embedded computing, potentially affordable housing). Admission and funding equivalence not verified; Texas State GRE policy needs checking.
-Next: university_professor_hunt and individual professor_hunt for Chen Pan and Mimi Xie.
+Next: individual professor hunt for the strongest matches in the [updated shortlist](UTSA_Professor_Shortlist.md).
 
 ## Coverage and limitations
 | Item | Status |
@@ -131,11 +143,11 @@ Next: university_professor_hunt and individual professor_hunt for Chen Pan and M
 | CS/EE published stipend and annual basis | Complete in prior report |
 | Actual average, CE rate, Fall 2027 offers | Not established |
 | Federal/state/local tax and take-home | Partial; 2027 brackets require confirmation |
-| Individual and family budgets, funding gaps | Complete as planning scenarios; actual insurance/childcare and local sampling partial |
+| Individual and family budgets, funding gaps | Partial. Planning ranges and subtotals verified arithmetically. Current leases and insurance/childcare quotes unavailable. |
 | Schools and housing | Partial |
 | Mosque names/addresses/distances | Partial; interactive map details not retained |
 | Campus prayer facility | Complete in prior report |
 | Supervisor culture, recruitment, placements and industry | Partial or unconfirmed |
 | Public-safe Markdown | Complete |
 
-This portable report transcribes the prior chat research with source URLs where retained; no fresh verification was performed during upload. Estimates and missing map data are explicitly marked. No personal applicant information is included.
+Where official program or housing data could not be reached, the report uses the prior UTSA review. The December 12 pass verified the metro rent dataset, Texas county comparison, historical childcare row, food benchmarks and selected research artifacts. Estimates and missing map data are explicitly marked. No personal applicant information is included.
