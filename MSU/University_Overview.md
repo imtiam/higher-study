@@ -86,6 +86,8 @@ MSU is a public university. The Starkville-area campus uses the postal city Miss
 
 ## 5. Potential PhD supervisors
 
+See the [dedicated professor shortlist](MSU_Professor_Shortlist.md) for outreach order and an additional ECE lead with a documented Jetson Nano capstone.
+
 | Contact priority | Person and evidence | Suggested direction | Fall 2027 recruitment, funding and mentoring |
 | --- | --- | --- | --- |
 | **A2, first contact** | **Jingdao Chen**, CSE associate professor per his December 2026 author profile, which records the August 2026 promotion. Published professional email **chenjingdao@cse.msstate.edu**. RAPTOR work spans construction and disaster-response robotics, scene understanding and robot perception. | Implement a resource-aware camera–IMU perception pipeline on a robot. Publish accuracy, p95 latency, deadline misses and energy by target board. An MCU sensor front end could run event detection while an SoC handles perception. | Unconfirmed. July 2025 NSF CAREER award listed on the faculty site provides a funding signal. Ask about a funded opening, platform access and supervision. Workload and flexibility unknown. [Profile and publications](https://jingdao.github.io/) · [NSF award 2440583](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2440583) |
