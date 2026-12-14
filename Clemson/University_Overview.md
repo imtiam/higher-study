@@ -16,16 +16,18 @@ Priority B+ (conditional target). CS accepts DET 115, GRE optional, no applicati
 CS permits bachelor's entry; master's entry minimum 40 credits. Prepare SOP, CV, transcripts, recommendations (confirm exact count), and official English scores. University DET minimum 115, IELTS 6.5, PTE 54, TOEFL iBT 4.0 on new scale; scores valid two years. TA screening may be higher. Exemptions depend on qualifying education or approved language pathway. No application fee. Published recurring CS deadlines projected for 2027: Jan 1 priority, March 15 final, April 15 general international processing (not an extension). Apply: https://gradapply.clemson.edu/apply/ . Coordinator: rollin7@clemson.edu.
 
 ## Department reputation and faculty
+
+The [Fall 2027 professor shortlist](Clemson_Professor_Shortlist.md), updated December 14, adds leads for physical robotics, assistive perception and wearable systems. It also identifies a general invitation from Tida’s lab.
 R1 institution, approximately 60 Computing faculty. Moderate Edge AI evidence, limited verified MCU TinyML depth; ECE hardware opportunities. University reports visualization and CS education rankings but edition/scope not independently verified; no reliable TinyML rank or peer comparison established. AI institute and supercomputing resources available.
 
 | Faculty | Fit | Contact priority | Recruitment/funding |
 |---|---|---|---|
-| Xiaolong Ma (ECE) | Quantization, sparsity, edge inference; recent HPC work | A2 | Unconfirmed/unknown |
+| Xiaolong Ma (ECE) | Model compression and GPU-friendly sparsity | A2 | Unconfirmed/unknown |
 | Xiaoyong Yuan | Collaborative inference, privacy, edge | B | Unconfirmed/unknown |
 | Tao Wei | Efficient inference, resource-constrained systems, NEXT Lab | B | Unconfirmed/unknown |
-| Umamahesh Tida | Compute-in-memory accelerators, ASIC | B | Unconfirmed/unknown |
+| Umamaheswara Rao Tida | Compute-in-memory accelerators, ASIC | B | General invitation. Fall 2027 funding unconfirmed. |
 
-No verified MCU deployment, mentoring, hours, graduation outcomes or Fall 2027 funded openings for these faculty. Contact priorities provisional, not weighted supervision scores. Recent examples: Yuan collaborative inference privacy framework (CVPR Findings 2026, accepted); Ma FedCust (Performance Evaluation, March 2025); OPSERVE (AIonHPC workshop, November 2026, GPU/HPC); BatchFlow (SC, November 2026, training systems). These are adjacent, not proof of TinyML. NEXT Lab reports NSF-backed efficient-inference spinoff later joining AMD; no specific RA commitment established.
+No measured MCU inference or funded Fall 2027 opening was verified. Confirm current advising, graduation outcomes and schedule expectations with each lab. The December 14 shortlist replaces a same-name HPC publication record with the Clemson-affiliated Ma’s [Chase](https://github.com/luuyin/chase) and [CD-MoE](https://github.com/duterscmy/CD-MoE) artifacts.
 
 ## Funding and tax
 Qualified CS PhD applicants automatically considered for assistantships. Tuition reduction, twice-monthly stipend, 9/12-month appointments, university-wide typical 10–28 service hours/week; summer and renewal contract-dependent. Actual CS average and guaranteed annual amount unknown. 2026–27 nonresident doctoral tuition $11,274/semester without funding; assistant fees $604 plus $70 off-campus transit per semester; subsidized student insurance $63 fall + $398 spring/summer. Two-semester total fees and student insurance $1,809, excluding uncovered tuition, dependent premiums and summer fees. Confirm exact remission.
@@ -76,7 +78,7 @@ Apply by Jan 1 priority if feasible. Contact Ma, Yuan, Wei and Tida for actual 2
 - https://www.clemson.edu/cecas/departments/computing/research/index.html
 - https://www.clemson.edu/cecas/departments/computing/academics/
 - https://www.clemson.edu/cecas/departments/ece/faculty_staff/faculty/xma.html
-- https://xiaolongm0.github.io/publications/
+- https://xiaolongma2016.com/
 - https://xiaoyon.people.clemson.edu/publications.html
 - https://www.clemson.edu/cecas/departments/ece/faculty_staff/faculty/twei.html
 - https://umamahesh-tida.github.io/
