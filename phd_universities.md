@@ -20,7 +20,7 @@
 | 10 | Texas State University | Texas (TX) | 115 | Not required (CS) | High |
 | 11 | University of Wyoming | Wyoming (WY) | 110 | Optional | Medium |
 | 12 | Iowa State University | Iowa (IA) | 115 | Optional (CS) | Competitive |
-| 13 | Tennessee Technological University | Tennessee (TN) | 100 | Conflicting policies; confirm for international applicants | Conditional |
+| 13 | Tennessee Technological University | Tennessee (TN) | 100 | Not required (CS Ph.D.); Required/multi-parameter (Eng Ph.D. ECE/ME; confirm for Fall 2027) | Conditional |
 | 14 | University of Tennessee, Knoxville | Tennessee (TN) | 120 | Optional (EECS) | After DET retake |
 | 15 | Indiana University Bloomington | Indiana (IN) | 130 (recommended) | Optional (Intelligent Systems Engineering) | After DET retake |
 | 16 | Purdue University | Indiana (IN) | 115 + required subscores | Not required (CS) | Ambitious |
