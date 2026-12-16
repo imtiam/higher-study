@@ -13,7 +13,7 @@
 | 3 | University of Texas at San Antonio (UTSA) | Texas (TX) | 100 | Not listed as required (CS) | Very high |
 | 4 | University of Texas at Dallas (UT Dallas) | Texas (TX) | 105 | Not required (ECE) | High |
 | 5 | Washington State University | Washington (WA) | 105 | Optional | High |
-| 6 | University of Texas at Arlington (UTA) | Texas (TX) | 100* | Not required (CS/CE) | High |
+| 6 | University of Texas at Arlington (UTA) | Texas (TX) | 100* | Not required (CS/CE/EE) | High |
 | 7 | University of North Texas (UNT) | Texas (TX) | 100* | Optional | High |
 | 8 | Mississippi State University | Mississippi (MS) | 105 | Optional; may help for assistantships | High |
 | 9 | South Dakota Mines | South Dakota (SD) | 105 | Not required (EE) | High |
