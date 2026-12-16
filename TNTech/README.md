@@ -28,8 +28,8 @@ Two leads found in older Tennessee Tech web pages were confirmed to have transit
 
 ## Key Program & Outreach Notes
 * **Recommended Outreach Order:**
-  1. **Wave 1 (Primary A2):** `shasan@tntech.edu`, `hyoon@tntech.edu`, `mismail@tntech.edu`, `mgupta@tntech.edu`
-  2. **Wave 2 (Secondary B):** `scanfield@tntech.edu`, `aalouani@tntech.edu`, `mmahmoud@tntech.edu`
+  1. **Wave 1 (Primary A2):** Dr. Syed Rafay Hasan (`shasan@tntech.edu`), Dr. Hyung-Jin (Daniel) Yoon (`hyoon@tntech.edu`), Dr. Muhammad Ismail (`mismail@tntech.edu`), Dr. Maanak Gupta (`mgupta@tntech.edu`)
+  2. **Wave 2 (Secondary B):** Dr. Stephen Canfield (`scanfield@tntech.edu`), Dr. Ali T. Alouani (`aalouani@tntech.edu`), Dr. Mohamed M. E. A. Mahmoud (`mmahmoud@tntech.edu`)
 * **Admissions & Funding Reminders:**
   * **DET Minimum:** 100 overall (TOEFL iBT 79, IELTS 6.0; ETS code **1804**); international application fee **$40**.
   * **GRE:** Not required under the CS Ph.D. catalog rule (confirm with `jgannod@tntech.edu`); required/evaluated in Engineering Ph.D. (ECE/ME) for non-TTU graduates (confirm with ECE / `mrao@tntech.edu`).
