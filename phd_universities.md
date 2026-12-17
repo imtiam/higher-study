@@ -11,7 +11,7 @@
 | 1 | University of Louisiana at Lafayette (ULL) | Louisiana (LA) | 110 | Optional | Very high |
 | 2 | Texas Tech University | Texas (TX) | 100 | Waived (CS); optional/recommended (EE) | Very high |
 | 3 | University of Texas at San Antonio (UTSA) | Texas (TX) | 100 | Not listed as required (CS) | Very high |
-| 4 | University of Texas at Dallas (UT Dallas) | Texas (TX) | 105 | Not required (ECE) | High |
+| 4 | University of Texas at Dallas (UT Dallas) | Texas (TX) | 105 | Optional (CS recent cycles); Temp. waived / verify (CE/EE); Not required (ME) | High (Conditional) |
 | 5 | Washington State University | Washington (WA) | 105 | Optional | High |
 | 6 | University of Texas at Arlington (UTA) | Texas (TX) | 100* | Not required (CS/CE/EE) | High |
 | 7 | University of North Texas (UNT) | Texas (TX) | 100* | Optional | High |
