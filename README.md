@@ -37,12 +37,13 @@ This repository may be publicly visible. Do not commit personal records, private
 - [University hunt](instruction/university_hunt/)
 - [University professor hunt](instruction/university_professor_hunt/)
 - [Individual professor hunt](instruction/professor_hunt/)
+- [Professor outreach (Email & SOP)](instruction/professor_outreach/)
 
 Give any web-enabled AI the workflow link and subject name. Each workflow is self-contained; see [instruction index](instruction/).
 
 ## Reusable Agent Skill
 
-[**phd-research**](skills/phd-research/) is a portable, instruction-only skill following the [Agent Skills specification](https://agentskills.io/specification). It bundles all three research workflows, so users can install once and invoke whichever workflow they need. The original link-based instructions remain available.
+[**phd-research**](skills/phd-research/) is a portable, instruction-only skill following the [Agent Skills specification](https://agentskills.io/specification). It bundles all four research and outreach workflows, so users can install once and invoke whichever workflow they need. The original link-based instructions remain available.
 
 ### Install in a skills-compatible agent
 
@@ -72,6 +73,7 @@ Natural-language examples for skills-enabled agents:
 ```text
 Use phd-research to shortlist TinyML professors at Texas A&M University.
 Use phd-research to investigate Jiayi Meng at UTA.
+Use phd-research to prepare a tailored email and SOP for Jiayi Meng at UTA.
 Use phd-research to evaluate UT Dallas; Department: Computer Science; Intake: Fall 2028.
 ```
 
@@ -130,6 +132,22 @@ University: University of Texas at Arlington
 
 The university is optional for individual professor research, but helps distinguish professors with similar names.
 
+### 4. Professor outreach (Tailored Email & SOP)
+
+Use to verify a professor's current research, prepare a professor-matched outreach email and Statement of Purpose (SOP) from your private CV and base SOP, and apply the 5-pass `humanizer-loop` workflow to both documents. Keep private CV/SOP inputs and tailored outputs outside this public repository.
+
+```text
+Use the complete outreach instructions from:
+https://github.com/imtiam/higher-study/tree/main/instruction/professor_outreach
+
+Professor: Jiayi Meng
+University: University of Texas at Arlington
+
+[Paste or attach your private CV/resume and base SOP here, or reference your private local workspace]
+```
+
+[Read instructions](instruction/professor_outreach/README.md) | [Raw Markdown](https://raw.githubusercontent.com/imtiam/higher-study/main/instruction/professor_outreach/README.md)
+
 ### Access and saving results
 
 - The repository is public: no GitHub plugin or account is required merely to read the instructions, provided the agent has web access.
@@ -138,4 +156,4 @@ The university is optional for individual professor research, but helps distingu
 - To publish findings, explicitly ask: "Save the completed public-safe Markdown report to this repository, preserving existing files, and provide the commit link." This requires authorized GitHub write access. Otherwise request a Markdown report for manual upload.
 - Never upload applicant/owner personal or identifying information, private correspondence, confidential student feedback or personal financial data. The privacy rules are mandatory.
 
-Suggested order: university hunt → university professor hunt → individual professor hunt for shortlisted candidates. Each workflow can also be used independently. Agent compatibility and instruction-following quality vary; review the sources and coverage checklist before relying on results.
+Suggested order: university hunt → university professor hunt → individual professor hunt for shortlisted candidates → professor outreach (tailored Email & SOP) kept strictly in private storage. Each workflow can also be used independently. Agent compatibility and instruction-following quality vary; review the sources and coverage checklist before relying on results.

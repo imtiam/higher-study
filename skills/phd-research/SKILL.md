@@ -1,9 +1,9 @@
 ---
 name: phd-research
-description: Research and compare PhD universities, identify potential supervisors, or investigate individual professors with evidence-based checks on admissions, funding, departmental reputation, stipends, taxes, individual and family living costs, nearby community amenities, TinyML and Edge AI research, recruitment, mentoring, workload and family-compatible lab culture. Use for university hunts, professor shortlists and supervisor due diligence.
+description: Research and compare PhD universities, identify potential supervisors, investigate individual professors, or prepare humanized professor-tailored outreach emails and Statements of Purpose (SOPs) with evidence-based checks on admissions, funding, departmental reputation, stipends, taxes, individual and family living costs, nearby community amenities, TinyML and Edge AI research, recruitment, mentoring, workload and family-compatible lab culture. Use for university hunts, professor shortlists, supervisor due diligence, and tailored email/SOP preparation.
 compatibility: Requires current web research for verified findings. Repository write access is optional and only needed for authorized publishing.
 metadata:
-  version: "1.2.0"
+  version: "1.3.0"
 ---
 
 # PhD research
@@ -17,6 +17,7 @@ Use this skill for public-safe, sourced doctoral program and supervisor research
 | Evaluate a university or doctoral program | [University hunt](references/university-hunt.md) |
 | Discover or shortlist professors at a university | [University professor hunt](references/university-professor-hunt.md) |
 | Investigate a named professor in depth | [Professor hunt](references/professor-hunt.md) |
+| Prepare a tailored outreach Email & SOP with humanizer-loop | [Professor outreach](references/professor-outreach.md) |
 
 Read the selected reference before researching. For a combined request, read all applicable references. If the reference cannot be accessed, disclose the limitation and do not claim full compliance.
 
@@ -35,6 +36,7 @@ Read the selected reference before researching. For a combined request, read all
 - Use phd-research: university hunt for University of Texas at Dallas; Department: Computer Science.
 - Use phd-research: university professor hunt for Texas A&M University.
 - Use phd-research: professor hunt for Jiayi Meng at University of Texas at Arlington.
+- Use phd-research: professor outreach for Jiayi Meng at University of Texas at Arlington (with private CV and base SOP).
 - Use phd-research: compare two universities for Fall 2028 in computer architecture, prioritizing funded offers.
 
 The full workflow references are bundled with this skill; no external instruction download is required after installation. Current research still requires web access.

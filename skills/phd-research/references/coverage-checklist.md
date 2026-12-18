@@ -32,6 +32,8 @@ Use these prompts to review a completed report. Mark Complete / Partial / Not ch
 | Public opinions distinguished from verified facts | | |
 | Sources, dates, assumptions and unknowns included | | |
 | Applicant privacy and public-safe output reviewed | | |
+| Tailored Email and SOP aligned to verified professor papers/lab without factual drift (professor outreach) | | |
+| 5-pass humanizer-loop applied to both Email and SOP with >=85% per paragraph and >=90% overall (professor outreach) | | |
 | Authorized publication verified, if requested | | |
 
 Never mark a check Complete merely because a section exists. Human review is required before consequential decisions.
