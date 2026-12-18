@@ -17,7 +17,7 @@
 | 7 | University of North Texas (UNT) | Texas (TX) | 100* | Optional | High |
 | 8 | Mississippi State University | Mississippi (MS) | 105 | Optional; may help for assistantships | High |
 | 9 | South Dakota Mines | South Dakota (SD) | 105 | Not required (EE) | High |
-| 10 | Texas State University | Texas (TX) | 115 | Not required (CS) | High |
+| 10 | Texas State University | Texas (TX) | 115 (CS); 110 (EE/MME) | Not required (CS); Waived w/ M.S. (EE/MME) | High (Conditional) |
 | 11 | University of Wyoming | Wyoming (WY) | 110 | Optional | Medium |
 | 12 | Iowa State University | Iowa (IA) | 115 | Optional (CS) | Competitive |
 | 13 | Tennessee Technological University | Tennessee (TN) | 100 | Not required (CS Ph.D.); Required/multi-parameter (Eng Ph.D. ECE/ME; confirm for Fall 2027) | Conditional |
