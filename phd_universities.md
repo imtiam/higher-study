@@ -19,7 +19,7 @@
 | 9 | South Dakota Mines | South Dakota (SD) | 105 | Not required (EE, DSE, ME Ph.D. per catalog; confirm conflict vs. general admissions page) | High (Conditional) |
 | 10 | Texas State University | Texas (TX) | 115 (CS); 110 (EE/MME) | Not required (CS); Waived w/ M.S. (EE/MME) | High (Conditional) |
 | 11 | University of Wyoming | Wyoming (WY) | 110 | Optional | Medium |
-| 12 | Iowa State University | Iowa (IA) | 115 | Optional (CS) | Competitive |
+| 12 | Iowa State University | Iowa (IA) | 115 | Optional (CS, ECpE, ME Ph.D.); ABE holistic | Competitive (ECpE Jan 15 / ABE Feb 2 / ME Feb 7; CS Dec 15 passed) |
 | 13 | Tennessee Technological University | Tennessee (TN) | 100 | Not required (CS Ph.D.); Required/multi-parameter (Eng Ph.D. ECE/ME; confirm for Fall 2027) | Conditional |
 | 14 | University of Tennessee, Knoxville | Tennessee (TN) | 120 | Optional (EECS) | After DET retake |
 | 15 | Indiana University Bloomington | Indiana (IN) | 130 (recommended) | Optional (Intelligent Systems Engineering) | After DET retake |
