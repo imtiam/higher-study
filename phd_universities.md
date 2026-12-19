@@ -12,7 +12,7 @@
 | 2 | Texas Tech University | Texas (TX) | 100 | Waived (CS); optional/recommended (EE) | Very high |
 | 3 | University of Texas at San Antonio (UTSA) | Texas (TX) | 100 | Not listed as required (CS, CE, EE) | Very high (Conditional) |
 | 4 | University of Texas at Dallas (UT Dallas) | Texas (TX) | 105 | Optional (CS recent cycles); Temp. waived / verify (CE/EE); Not required (ME) | High (Conditional) |
-| 5 | Washington State University | Washington (WA) | 105 | Optional | High |
+| 5 | Washington State University | Washington (WA) | 105 (110 Conversation subscore)* | Optional (EECS, BSE, MME) | High (Conditional) |
 | 6 | University of Texas at Arlington (UTA) | Texas (TX) | 100* | Not required (CS/CE/EE) | High |
 | 7 | University of North Texas (UNT) | Texas (TX) | 100* | Optional | High |
 | 8 | Mississippi State University | Mississippi (MS) | 105 (w/ EAP 5323) / 115 (full proficiency) for CSE/ME; **Not accepted in ECE** (TOEFL 79 / IELTS 6.5) | Not required (CSE/ECE general); verify non-EAC/ABET ECE rule | High (Conditional) |
