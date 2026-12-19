@@ -16,7 +16,7 @@
 | 6 | University of Texas at Arlington (UTA) | Texas (TX) | 100* | Not required (CS/CE/EE) | High |
 | 7 | University of North Texas (UNT) | Texas (TX) | 100* | Optional | High |
 | 8 | Mississippi State University | Mississippi (MS) | 105 (w/ EAP 5323) / 115 (full proficiency) for CSE/ME; **Not accepted in ECE** (TOEFL 79 / IELTS 6.5) | Not required (CSE/ECE general); verify non-EAC/ABET ECE rule | High (Conditional) |
-| 9 | South Dakota Mines | South Dakota (SD) | 105 | Not required (EE) | High |
+| 9 | South Dakota Mines | South Dakota (SD) | 105 | Not required (EE, DSE, ME Ph.D. per catalog; confirm conflict vs. general admissions page) | High (Conditional) |
 | 10 | Texas State University | Texas (TX) | 115 (CS); 110 (EE/MME) | Not required (CS); Waived w/ M.S. (EE/MME) | High (Conditional) |
 | 11 | University of Wyoming | Wyoming (WY) | 110 | Optional | Medium |
 | 12 | Iowa State University | Iowa (IA) | 115 | Optional (CS) | Competitive |
