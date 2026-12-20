@@ -9,7 +9,7 @@
 | # | University | State | Minimum DET score | GRE requirement | Application priority |
 |---:|---|---|---|---|---|
 | 1 | University of Louisiana at Lafayette (ULL) | Louisiana (LA) | 110 | Optional | Very high |
-| 2 | Texas Tech University | Texas (TX) | 100 | Waived (CS); optional/recommended (EE) | Very high |
+| 2 | Texas Tech University | Texas (TX) | 100 | Waived (CS); not mandatory/recommended (EE); **Required (ME)** | **A− / High conditional** (Jan 15, 2027 priority; CS TA $26k 12-mo, 0% TX tax, unsubsidized SHIP ~$261/mo/person, no family housing) |
 | 3 | University of Texas at San Antonio (UTSA) | Texas (TX) | 100 | Not listed as required (CS, CE, EE) | Very high (Conditional) |
 | 4 | University of Texas at Dallas (UT Dallas) | Texas (TX) | 105 | Optional (CS recent cycles); Temp. waived / verify (CE/EE); Not required (ME) | High (Conditional) |
 | 5 | Washington State University | Washington (WA) | 105 (110 Conversation subscore)* | Optional (EECS, BSE, MME) | High (Conditional) |
